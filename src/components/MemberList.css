@@ -1,0 +1,20 @@
+.members-page {
+  padding: 40px;
+}
+
+.members-page table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.members-page th,
+.members-page td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: left;
+}
+
+.members-page th {
+  background: #f3f4f6;
+}

@@ -1,0 +1,106 @@
+/* HERO SECTION */
+.hero {
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  transition: background-image 1s ease-in-out;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.hero-content {
+  position: relative;
+  color: white;
+  padding: 0 60px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.hero-content h1 {
+  font-size: 30px;
+  color: white;
+}
+
+.hero-content p {
+  font-size: 48px;
+  font-weight: bold;
+}
+
+.hero-content button {
+  margin-top: 30px;
+  padding: 12px 24px;
+  font-size: 16px;
+  border: none;
+  background: #ffc6c6;
+  color: rgb(26, 24, 24);
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  width: 400px;
+}
+
+.hero-content button:hover {
+  background: #f0b4b4;
+}
+
+/* PRICING SECTION */
+.pricing {
+  padding: 60px;
+  background: #f5f7fb;
+  text-align: center;
+}
+
+.pricing h2 {
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+
+.plans {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.plan-card {
+  background: white;
+  padding: 30px;
+  width: 220px;
+  border-radius: 10px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.1);
+}
+
+.plan-card h3 {
+  font-size: 20px;
+}
+
+.plan-card h1 {
+  color: #333;
+  margin: 15px 0;
+}
+
+.plan-card p {
+  color: #555;
+}
+
+.plan-card button {
+  margin-top: 15px;
+  padding: 10px;
+  width: 100%;
+  border: none;
+  background: #333;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.plan-card button:hover {
+  background: #f5d0d0;
+}

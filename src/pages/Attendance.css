@@ -1,0 +1,28 @@
+.attendance-page {
+  padding: 40px;
+}
+
+.attendance-page table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.attendance-page th,
+.attendance-page td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: center;
+}
+
+.attendance-page button {
+  padding: 6px 12px;
+  background: #16a34a;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.attendance-page button:hover {
+  background: #15803d;
+}
